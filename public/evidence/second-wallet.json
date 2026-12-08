@@ -1,0 +1,29 @@
+{
+  "readAt": "2026-12-08T11:44:24.606Z",
+  "observedIn": "Real browser, live Jupiter position and history GETs, recorded PSG hedge books",
+  "calls": [
+    "https://api.jup.ag/prediction/v1/positions?ownerPubkey=9yyu6Mj9ob4qehRT2zXCGWX7w9Qu4dkG8NYxzFCTHc3J&start=0&end=100",
+    "https://api.jup.ag/prediction/v1/history?ownerPubkey=9yyu6Mj9ob4qehRT2zXCGWX7w9Qu4dkG8NYxzFCTHc3J&marketId=POLY-7431440&start=0&end=100"
+  ],
+  "owner": "9yyu6Mj9ob4qehRT2zXCGWX7w9Qu4dkG8NYxzFCTHc3J",
+  "market": "POLY-7431440",
+  "account": "Gcf72jc1XGGtxAKTkyyN2mieUesBsks9xghUYr5TwmNS",
+  "isYes": true,
+  "quantity": "232.5",
+  "costMicro": "118574999",
+  "feesMicro": "5276800",
+  "matchedFills": [
+    {
+      "signature": "5CFHWgM64pGSFV8MPdHGY3NomntgAZmU9pgax1rPo48Si6Np3gW6qa2k9GeCMxXDUAjRyEgHHhzRt1W71q8LhdUJ",
+      "slot": "478761076",
+      "filledMicro": "232500000",
+      "costMicro": "118574999",
+      "feeMicro": "5276800"
+    }
+  ],
+  "cancelComparison": [
+    "−$123.85",
+    "+$104.79",
+    "+$354.79"
+  ]
+}
