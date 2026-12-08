@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.cache/
+test-results/
+playwright-report/
+.DS_Store
+.env*
+.vercel/
+
+# Machine-local production materials, comparison research and voice takes.
+research/
+release/
+scripts/analyze-reference.py
+scripts/capture-paper.mjs
+scripts/film-paper.py
+scripts/film-technical.py
+scripts/finish-eleven-take.py
+scripts/record-release.mjs
+scripts/submission-film.mjs
+scripts/technical-plates.mjs
+*.aiff
+*.mp3
+*.mp4
+*.wav
+*.webm
+*.pem
+*.key
