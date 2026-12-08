@@ -1,0 +1,11 @@
+{
+  "notes": "Three best displayed NO bid levels retained from Jupiter orderbook reads during research, descending best first. Each level is [NO bid in dollars, available contracts]. YES ask = 1 - NO bid. Depth beyond these levels is not known in this replay.",
+  "napoli": {
+    "under": {"market":"POLY-7432101-1","readAt":"2026-12-08T11:21:28.365Z","noBids":[["0.9750",2458.46],["0.9740",289.06],["0.9730",22.41]]},
+    "exact": {"market":"POLY-7433685","readAt":"2026-12-08T11:21:28.370Z","noBids":[["0.9750",536.68],["0.9740",4351],["0.9730",1433.03]]}
+  },
+  "paris": {
+    "under": {"market":"POLY-7432314-1","readAt":"2026-12-08T11:21:10.804Z","noBids":[["0.9600",1888.81],["0.9590",97.57],["0.9580",108.66]]},
+    "exact": {"market":"POLY-7433556","readAt":"2026-12-08T11:21:11.291Z","noBids":[["0.9600",4349],["0.9590",918.01],["0.9580",1377.49]]}
+  }
+}
