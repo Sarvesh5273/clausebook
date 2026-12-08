@@ -1,0 +1,14 @@
+{
+  "reviewDate":"2026-12-08 UTC",
+  "sources":["https://docs.jup.ag/user-docs/trade/predict/fees","https://docs.jup.ag/user-docs/trade/predict/sports-markets","https://docs.polymarket.com/trading/fees"],
+  "route":"Standard Polymarket-sourced Jupiter Browse contracts, JupUSD taker purchase. Identified by Jupiter provider=polymarket, matching provider condition ID, and a visible YES/NO dollar order book. Football category and the name 'Exact Score' alone do not identify the route.",
+  "routeCheck":"For each listed Jupiter ID, GET https://api.jup.ag/prediction/v1/markets/{id} and /orderbook/{id}; check conditionId against the linked Gamma record. Gamma feeSchedule for all four: feesEnabled=true, rate=0.05, exponent=1, takerOnly=true. Recorded levels are in src/data/books.json.",
+  "builderRateOfTradeValue":0.02,"providerTakerFormula":"quantity * 0.05 * price * (1-price), summed per estimated fill level",
+  "excluded":"Separate Sports ticket product: no order book, separate sportsbook odds and currently no trading fees. Model excludes swaps, network fees and rebates. Live read updates depth, not fee schedules.",
+  "hedges":[
+    {"jupiterId":"POLY-7432101-1","conditionId":"0xb2427231597e3afa7d879db356e3f09462cd789e787b6565efe35c45c8d3c272","gamma":"https://gamma-api.polymarket.com/markets/7432101"},
+    {"jupiterId":"POLY-7433685","conditionId":"0xeee4c2a0e75736f06d92daf12249361832819e6aa5ee294faefe14e7c7343800","gamma":"https://gamma-api.polymarket.com/markets/7433685"},
+    {"jupiterId":"POLY-7432314-1","conditionId":"0xe510159a338de4784eb353590fdc5ad034824bf3b1dd1e302887496d5afbbc0c","gamma":"https://gamma-api.polymarket.com/markets/7432314"},
+    {"jupiterId":"POLY-7433556","conditionId":"0xa268fdd88fe90becf4fcc741fb06a3819390911b38eac785d59d5c5669e244c4","gamma":"https://gamma-api.polymarket.com/markets/7433556"}
+  ]
+}
